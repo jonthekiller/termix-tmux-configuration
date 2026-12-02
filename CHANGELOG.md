@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.4
+
+### Changed
+
+- Rebuilt with `@termix-ssh/plugin-sdk` 2.12.0 (toolchain update for Termix 26.12.0; Plugin API stays 2.9.0 — `engine.api` `^2.0.0` and `engine.termix` `>=26.11.2` cover it as is). 2.12.0 fills in sources missing from dependency source maps so DevTools stops asking for them from the server, and extends the migration database-function check to every statement; this plugin's migrations pass it unchanged, and its behaviour is unchanged — no new SDK 2.12.0 APIs are used (all are opt-in and marked Termix 26.12.0). Required only in the sense that the release ships the newer toolchain; the plugin runs on Termix 26.11.2+ like 1.2.3
+
 ## 1.2.3
 
 ### Fixed
